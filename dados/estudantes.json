@@ -1,0 +1,110 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Mariana Silva",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Programação Web",
+                "nota1": 8.5,
+                "nota2": 9,
+                "faltas": 2
+            },
+            {
+                "nome": "Banco de Dados",
+                "nota1": 7.5,
+                "nota2": 8,
+                "faltas": 4
+            },
+            {
+                "nome": "Redes de Computadores",
+                "nota1": 9,
+                "nota2": 9.5,
+                "faltas": 0
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Pedro Henrique",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Programação Web",
+                "nota1": 5,
+                "nota2": 6,
+                "faltas": 6
+            },
+            {
+                "nome": "Banco de Dados",
+                "nota1": 8,
+                "nota2": 9,
+                "faltas": 2
+            },
+            {
+                "nome": "Redes de Computadores",
+                "nota1": 7,
+                "nota2": 8,
+                "faltas": 4
+            },
+             {
+                "nome": "Análise de Sistemas",
+                "nota1": 10,
+                "nota2": 5,
+                "faltas": 8
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Ana Costa",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "disciplinas": [
+            {
+                "nome": "Programação Web",
+                "nota1": 9,
+                "nota2": 10,
+                "faltas": 0
+            },
+            {
+                "nome": "Banco de Dados",
+                "nota1": 6,
+                "nota2": 7,
+                "faltas": 3
+            }
+        ]
+    },
+    {
+        "matricula": "1234",
+        "senha": "1234",
+        "nome": "Nairon Viana",
+        "curso": "ADM",
+        "modulo": 8,
+        "disciplinas": [
+            {
+                "nome": "Economia e Financas",
+                "nota1": 8.5,
+                "nota2": 9,
+                "faltas": 2
+            },
+            {
+                "nome": "Teoria da Administração",
+                "nota1": 7.5,
+                "nota2": 8,
+                "faltas": 4
+            },
+            {
+                "nome": "Empreendedorismo",
+                "nota1": 9,
+                "nota2": 9.5,
+                "faltas": 0
+            }
+        ]
+    }
+]
